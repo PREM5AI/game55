@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zombie Horror Shooter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+    <div id="ui">
+        <div>Score: <span id="score">0</span></div>
+        <div>Health: <span id="health">100</span></div>
+        <div>Wave: <span id="wave">1</span></div>
+    </div>
+    <div id="instructions">
+        WASD: Move | Mouse: Aim/Shoot | Survive the horror...
+    </div>
+
+    <!-- Audio Effects -->
+    <audio id="shootSound" preload="auto">
+        <source src="shoot.mp3" type="audio/mpeg">
+        <source src="shoot.wav" type="audio/wav">
+    </audio>
+    <audio id="zombieDieSound" preload="auto">
+        <source src="zombie-die.mp3" type="audio/mpeg">
+        <source src="zombie-die.wav" type="audio/wav">
+    </audio>
+    <audio id="hurtSound" preload="auto">
+        <source src="hurt.mp3" type="audio/mpeg">
+        <source src="hurt.wav" type="audio/wav">
+    </audio>
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="horror-bg.mp3" type="audio/mpeg">
+        <source src="horror-bg.wav" type="audio/wav">
+    </audio>
+
+    <script src="game.js"></script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
